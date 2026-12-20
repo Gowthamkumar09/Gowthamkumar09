@@ -4,12 +4,14 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=700&lines=Building+autonomous+multi-agent+systems;25+agents+ship+verified+code+daily;23+projects.+One+living+ecosystem.)](https://github.com/Gowthamkumar09/VYNTRIX)
 
-[![AI Developer](https://img.shields.io/badge/AI-Developer-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/VYNTRIX)
-[![Multi-Agent](https://img.shields.io/badge/Multi--Agent-Systems-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/VYNTRIX)
-[![AIML](https://img.shields.io/badge/AIML-Builder-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/ApplyPilot)
+<a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-ai.svg" height="44"></a>
+<a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-agents.svg" height="44"></a>
+<a href="https://github.com/Gowthamkumar09/ApplyPilot"><img src="assets/btn-aiml.svg" height="44"></a>
 
-[![Enter Ecosystem](https://img.shields.io/badge/ENTER_THE_LIVING_ECOSYSTEM-000000?style=for-the-badge)](https://gowthamkumar09.github.io/gowtham-os/)
-[![VYNTRIX Live](https://img.shields.io/badge/VYNTRIX-Live_Demo-000000?style=for-the-badge)](https://vyntrix-r3ce.onrender.com)
+
+<a href="https://gowthamkumar09.github.io/gowtham-os/"><img src="assets/btn-ecosystem.svg" height="48"></a>
+<a href="https://vyntrix-r3ce.onrender.com"><img src="assets/btn-vyntrix.svg" height="48"></a>
+
 
 ### I build autonomous AI systems that ship real software — not demos.
 
@@ -40,7 +42,6 @@ as its own public repository.
   <img src="assets/projects.svg" alt="Shipped products" width="100%">
 </a>
 
-[![VYNTRIX](https://img.shields.io/badge/VYNTRIX-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/VYNTRIX)
 [![Nexora](https://img.shields.io/badge/NEXORA-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/Nexora-control-with-ai-bot)
 [![RepoForge](https://img.shields.io/badge/REPOFORGE-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/repoforge)
 [![ApplyPilot](https://img.shields.io/badge/APPLYPILOT-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/ApplyPilot)
