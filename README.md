@@ -22,7 +22,7 @@
 ## THE LIVING ECOSYSTEM — 23 PROJECTS
 
 <a href="https://gowthamkumar09.github.io/gowtham-os/">
-  <img src="assets/ecosystem.gif" alt="GOWTHAM.OS — The Living Ecosystem" width="100%">
+  <img src="assets/ecosystem.svg" alt="GOWTHAM.OS — The Living Ecosystem" width="100%">
 </a>
 
 <div align="center">
