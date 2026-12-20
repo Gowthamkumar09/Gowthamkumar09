@@ -58,6 +58,19 @@ Built using multiple AI tools — orchestrated, reviewed and shipped by me.
 
 ---
 
+## VYNTRIX in Depth
+
+**25 agents. One autonomous engineering organisation.**
+
+Discovery from global feeds → opportunity scoring → agent orchestration →
+guardrails + tests → verified commits to main → daily report.
+Each generated application is published as its own public repository.
+
+Built using multiple AI tools, with per-agent evals, shared-memory dedupe,
+secret redaction and loud failure instead of fake green.
+
+---
+
 ## 04 — Contributions
 
 <img src="https://ghchart.rshah.org/Gowthamkumar09" width="100%" alt="Contribution graph">
