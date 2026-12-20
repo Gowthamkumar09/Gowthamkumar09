@@ -133,3 +133,5 @@ secret redaction and loud failure instead of fake green.
 <sub>Honest credit, no fake accounts: Antigravity and ChatGPT do not have GitHub accounts here, so they cannot appear in GitHub's Contributors sidebar — that sidebar only lists accounts that authored commits. Muse's work lands through the GitHub App. Direction, decisions, review and ownership are Gowtham's.</sub>
 
 </div>
+
+<!-- Co-authored with Muse and ChatGPT -->
