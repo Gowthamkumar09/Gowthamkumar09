@@ -114,3 +114,22 @@ secret redaction and loud failure instead of fake green.
 
 </div>
 <!-- LIVE-AI:END -->
+
+
+---
+
+<div align="center">
+
+## 06 — AI Contributors & Credits
+
+**Built using multiple AI tools — orchestrated, reviewed and shipped by Gowtham Kumar.**
+
+| AI tool | Role |
+|---|---|
+| **Muse** (Meta AI agent) | Code reviews, fixes, security hardening and profile/portfolio work — commits via the Muse GitHub App |
+| **Antigravity** | Initial build environment for VYNTRIX and early project scaffolding |
+| **ChatGPT** | Ideation, explanations and drafting support |
+
+<sub>Honest credit, no fake accounts: Antigravity and ChatGPT do not have GitHub accounts here, so they cannot appear in GitHub's Contributors sidebar — that sidebar only lists accounts that authored commits. Muse's work lands through the GitHub App. Direction, decisions, review and ownership are Gowtham's.</sub>
+
+</div>
