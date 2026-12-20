@@ -2,14 +2,14 @@
 
 <img src="assets/hero.svg" alt="Gowtham Kumar — AI Developer" width="100%">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=7EE8A2&center=true&vCenter=true&width=700&lines=Building+autonomous+multi-agent+systems;25+agents+ship+verified+code+daily;23+projects.+One+living+ecosystem.)](https://github.com/Gowthamkumar09/VYNTRIX)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=700&lines=Building+autonomous+multi-agent+systems;25+agents+ship+verified+code+daily;23+projects.+One+living+ecosystem.)](https://github.com/Gowthamkumar09/VYNTRIX)
 
-[![AI Developer](https://img.shields.io/badge/AI-Developer-7ee8a2?style=for-the-badge)](https://github.com/Gowthamkumar09/VYNTRIX)
-[![Multi-Agent](https://img.shields.io/badge/Multi--Agent-Systems-8ecbff?style=for-the-badge)](https://github.com/Gowthamkumar09/VYNTRIX)
-[![AIML](https://img.shields.io/badge/AIML-Builder-f2c879?style=for-the-badge)](https://github.com/Gowthamkumar09/ApplyPilot)
+[![AI Developer](https://img.shields.io/badge/AI-Developer-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/VYNTRIX)
+[![Multi-Agent](https://img.shields.io/badge/Multi--Agent-Systems-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/VYNTRIX)
+[![AIML](https://img.shields.io/badge/AIML-Builder-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/ApplyPilot)
 
 [![Enter Ecosystem](https://img.shields.io/badge/ENTER_THE_LIVING_ECOSYSTEM-000000?style=for-the-badge)](https://gowthamkumar09.github.io/gowtham-os/)
-[![VYNTRIX Live](https://img.shields.io/badge/VYNTRIX-Live_Demo-7ee8a2?style=for-the-badge)](https://vyntrix-r3ce.onrender.com)
+[![VYNTRIX Live](https://img.shields.io/badge/VYNTRIX-Live_Demo-000000?style=for-the-badge)](https://vyntrix-r3ce.onrender.com)
 
 ### I build autonomous AI systems that ship real software — not demos.
 
@@ -40,12 +40,12 @@ as its own public repository.
   <img src="assets/projects.svg" alt="Shipped products" width="100%">
 </a>
 
-[![VYNTRIX](https://img.shields.io/badge/VYNTRIX-7ee8a2?style=for-the-badge)](https://github.com/Gowthamkumar09/VYNTRIX)
-[![Nexora](https://img.shields.io/badge/NEXORA-8ecbff?style=for-the-badge)](https://github.com/Gowthamkumar09/Nexora-control-with-ai-bot)
-[![RepoForge](https://img.shields.io/badge/REPOFORGE-f2c879?style=for-the-badge)](https://github.com/Gowthamkumar09/repoforge)
-[![ApplyPilot](https://img.shields.io/badge/APPLYPILOT-c9a7ff?style=for-the-badge)](https://github.com/Gowthamkumar09/ApplyPilot)
+[![VYNTRIX](https://img.shields.io/badge/VYNTRIX-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/VYNTRIX)
+[![Nexora](https://img.shields.io/badge/NEXORA-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/Nexora-control-with-ai-bot)
+[![RepoForge](https://img.shields.io/badge/REPOFORGE-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/repoforge)
+[![ApplyPilot](https://img.shields.io/badge/APPLYPILOT-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/ApplyPilot)
 [![GOWTHAM.OS](https://img.shields.io/badge/GOWTHAM.OS-ffffff?style=for-the-badge)](https://github.com/Gowthamkumar09/gowtham-os)
-[![Opportunity Lab](https://img.shields.io/badge/OPPORTUNITY_LAB-7ee8a2?style=for-the-badge)](https://github.com/Gowthamkumar09/opportunity-lab)
+[![Opportunity Lab](https://img.shields.io/badge/OPPORTUNITY_LAB-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/opportunity-lab)
 
 ---
 
@@ -57,11 +57,11 @@ as its own public repository.
 
 ## 04 — Commit Studio
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Gowthamkumar09&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Gowthamkumar09&show_icons=true&theme=dark&hide_border=true)
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Gowthamkumar09&theme=tokyonight&hide_border=true)
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Gowthamkumar09&theme=dark&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gowthamkumar09&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gowthamkumar09&layout=compact&theme=dark&hide_border=true)
 
 ---
 
@@ -81,7 +81,7 @@ as its own public repository.
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a2e22,50:0b1530,100:1a1033&height=110&section=footer&text=ECOSYSTEM%20ONLINE&fontSize=26&fontColor=7ee8a2&animation=twinkling" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:222222&height=110&section=footer&text=ECOSYSTEM%20ONLINE&fontSize=26&fontColor=000000&animation=twinkling" width="100%">
 
 <sub>Autonomous systems, shipped daily · Open to AIML opportunities and collaboration</sub>
 
