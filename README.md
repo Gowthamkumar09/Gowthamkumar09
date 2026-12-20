@@ -4,13 +4,13 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=700&lines=Building+autonomous+multi-agent+systems;25+agents+ship+verified+code+daily;23+projects.+One+living+ecosystem.)](https://github.com/Gowthamkumar09/VYNTRIX)
 
-<a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-ai.svg" height="44"></a>
-<a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-agents.svg" height="44"></a>
-<a href="https://github.com/Gowthamkumar09/ApplyPilot"><img src="assets/btn-aiml.svg" height="44"></a>
+<a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-ai.svg" width="210"></a>
+<a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-agents.svg" width="210"></a>
+<a href="https://github.com/Gowthamkumar09/ApplyPilot"><img src="assets/btn-aiml.svg" width="210"></a>
 
 
-<a href="https://gowthamkumar09.github.io/gowtham-os/"><img src="assets/btn-ecosystem.svg" height="48"></a>
-<a href="https://vyntrix-r3ce.onrender.com"><img src="assets/btn-vyntrix.svg" height="48"></a>
+<a href="https://gowthamkumar09.github.io/gowtham-os/"><img src="assets/btn-ecosystem.svg" width="210"></a>
+<a href="https://vyntrix-r3ce.onrender.com"><img src="assets/btn-vyntrix.svg" width="210"></a>
 
 
 ### I build autonomous AI systems that ship real software — not demos.
@@ -58,9 +58,8 @@ as its own public repository.
 
 ## 04 — Contributions
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gowthamkumar09&theme=github-dark&hide_border=true&area=true" width="100%">
+<img src="https://ghchart.rshah.org/Gowthamkumar09" width="100%" alt="Contribution graph">
 
-![Contribution Snake](https://raw.githubusercontent.com/Gowthamkumar09/Gowthamkumar09/output/github-contribution-grid-snake-dark.svg)
 
 <sub>318 contributions in the last year</sub>
 
@@ -68,21 +67,21 @@ as its own public repository.
 
 ## 05 — Stack
 
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/Gowthamkumar09/VYNTRIX)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Gowthamkumar09/ApplyPilot)
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://github.com/Gowthamkumar09/VYNTRIX)
+<a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-typescript.svg" width="210"></a>
+<a href="https://github.com/Gowthamkumar09/ApplyPilot"><img src="assets/btn-python.svg" width="180"></a>
+<a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-react.svg" width="170"></a>
 
-[![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)](https://github.com/Gowthamkumar09/VYNTRIX)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://github.com/Gowthamkumar09/ApplyPilot)
-[![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)](https://github.com/Gowthamkumar09/gowtham-os)
+<a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-fastify.svg" width="180"></a>
+<a href="https://github.com/Gowthamkumar09/ApplyPilot"><img src="assets/btn-fastapi.svg" width="180"></a>
+<a href="https://github.com/Gowthamkumar09/gowtham-os"><img src="assets/btn-threejs.svg" width="180"></a>
 
-[![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)](https://github.com/Gowthamkumar09/VYNTRIX)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/Gowthamkumar09/VYNTRIX)
-[![Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/Gowthamkumar09/VYNTRIX/actions)
+<a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-groq.svg" width="150"></a>
+<a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-docker.svg" width="170"></a>
+<a href="https://github.com/Gowthamkumar09/VYNTRIX/actions"><img src="assets/btn-actions.svg" width="250"></a>
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:222222&height=110&section=footer&text=ECOSYSTEM%20ONLINE&fontSize=26&fontColor=000000&animation=twinkling" width="100%">
+### ECOSYSTEM ONLINE
 
 <sub>Autonomous systems, shipped daily · Open to AIML opportunities and collaboration</sub>
 
