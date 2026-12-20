@@ -24,7 +24,7 @@ as its own public repository.
 
 ---
 
-## The Living Ecosystem
+## 02 — The Living Ecosystem
 
 <a href="https://gowthamkumar09.github.io/gowtham-os/">
   <img src="assets/ecosystem.svg" alt="GOWTHAM.OS — The Living Ecosystem" width="100%">
@@ -34,7 +34,7 @@ as its own public repository.
 
 ---
 
-## Shipped Products & Labs
+## 03 — Shipped Products & Labs
 
 <a href="https://github.com/Gowthamkumar09/VYNTRIX">
   <img src="assets/projects.svg" alt="Shipped products" width="100%">
@@ -55,7 +55,7 @@ as its own public repository.
 
 ---
 
-## Commit Studio
+## 04 — Commit Studio
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Gowthamkumar09&show_icons=true&theme=tokyonight&hide_border=true)
 
@@ -65,7 +65,7 @@ as its own public repository.
 
 ---
 
-## Stack
+## 05 — Stack
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/Gowthamkumar09/VYNTRIX)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Gowthamkumar09/ApplyPilot)
