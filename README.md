@@ -2,6 +2,8 @@
 
 <img src="assets/hero.svg" alt="Gowtham Kumar — AI Developer" width="100%">
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=7EE8A2&center=true&vCenter=true&width=760&lines=Building+autonomous+multi-agent+systems;25+agents+ship+verified+code+daily;23+projects.+One+living+ecosystem.;Autonomous+Intelligence.+Infinite+Engineering.)](https://github.com/Gowthamkumar09/VYNTRIX)
+
 [![AI Developer](https://img.shields.io/badge/AI-Developer-7ee8a2?style=for-the-badge)](https://github.com/Gowthamkumar09/VYNTRIX)
 [![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent-Systems-8ecbff?style=for-the-badge)](https://github.com/Gowthamkumar09/VYNTRIX)
 [![AIML](https://img.shields.io/badge/AIML-Builder-f2c879?style=for-the-badge)](https://github.com/Gowthamkumar09/ApplyPilot)
@@ -64,6 +66,14 @@ Discovery -> Deduplication -> Opportunity Scoring -> Agent Orchestration
 -> Guardrails + Build + Tests -> Verified Commits -> Daily Report
 ```
 
+## ACHIEVEMENTS
+
+<div align="center">
+
+[![Trophies](https://github-profile-trophy.vercel.app/?username=Gowthamkumar09&theme=tokyonight&no-frame=true&no-bg=true&column=6)](https://github.com/Gowthamkumar09)
+
+</div>
+
 ## COMMIT STUDIO
 
 <div align="center">
@@ -88,5 +98,7 @@ Discovery -> Deduplication -> Opportunity Scoring -> Agent Orchestration
 ---
 
 <div align="center">
-<sub>ECOSYSTEM ONLINE · Autonomous systems, shipped daily.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a2e22,50:0b1530,100:1a1033&height=110&section=footer&text=ECOSYSTEM%20ONLINE&fontSize=26&fontColor=7ee8a2&animation=twinkling" width="100%">
+
+<sub>Autonomous systems, shipped daily.</sub>
 </div>
