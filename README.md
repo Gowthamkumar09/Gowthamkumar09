@@ -56,13 +56,13 @@ as its own public repository.
 
 ---
 
-## 04 — Commit Studio
+## 04 — Contributions
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Gowthamkumar09&show_icons=true&theme=dark&hide_border=true)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gowthamkumar09&theme=github-dark&hide_border=true&area=true" width="100%">
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Gowthamkumar09&theme=dark&hide_border=true)
+![Contribution Snake](https://raw.githubusercontent.com/Gowthamkumar09/Gowthamkumar09/output/github-contribution-grid-snake-dark.svg)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gowthamkumar09&layout=compact&theme=dark&hide_border=true)
+<sub>318 contributions in the last year</sub>
 
 ---
 
