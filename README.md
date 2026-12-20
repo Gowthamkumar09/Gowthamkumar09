@@ -135,3 +135,4 @@ secret redaction and loud failure instead of fake green.
 </div>
 
 <!-- Co-authored with Muse and ChatGPT -->
+Muse AI contribution acknowledgment
