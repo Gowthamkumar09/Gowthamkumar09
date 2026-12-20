@@ -9,17 +9,30 @@
 [![AIML](https://img.shields.io/badge/AIML-Builder-f2c879?style=for-the-badge)](https://github.com/Gowthamkumar09/ApplyPilot)
 [![Autonomous Systems](https://img.shields.io/badge/Autonomous-Systems-c9a7ff?style=for-the-badge)](https://github.com/Gowthamkumar09/repoforge)
 
-> Autonomous Intelligence. Infinite Engineering.
-> I build systems that discover problems, write code, verify themselves, and ship daily.
-
-[![Live Ecosystem](https://img.shields.io/badge/▶_ENTER_THE_LIVING_ECOSYSTEM-000000?style=for-the-badge&logoColor=white)](https://gowthamkumar09.github.io/gowtham-os/)
+[![Enter Ecosystem](https://img.shields.io/badge/ENTER_THE_LIVING_ECOSYSTEM-000000?style=for-the-badge)](https://gowthamkumar09.github.io/gowtham-os/)
 [![VYNTRIX Live](https://img.shields.io/badge/VYNTRIX-Live_Demo-7ee8a2?style=for-the-badge)](https://vyntrix-r3ce.onrender.com)
+[![Followers](https://img.shields.io/github/followers/Gowthamkumar09?style=for-the-badge&color=8ecbff)](https://github.com/Gowthamkumar09?tab=followers)
 
 </div>
 
 ---
 
-## THE LIVING ECOSYSTEM — 23 PROJECTS
+## About
+
+I build **autonomous AI systems that ship real software** — not demos.
+
+My flagship, **VYNTRIX**, is a 25-agent engineering organisation that discovers
+real problems from global feeds, scores them, generates code, passes guardrails
+and tests, commits verified work to main **every day at 06:00 IST**, and
+publishes each generated application as its own public repository.
+
+- **Focus:** multi-agent orchestration, LLM tooling, autonomous software factories
+- **Currently:** making VYNTRIX agents deeper — live-wiring core agents into every run
+- **Principle:** honest systems — guardrails, evals, loud failure, no fake green
+
+---
+
+## The Living Ecosystem — 23 Projects
 
 <a href="https://gowthamkumar09.github.io/gowtham-os/">
   <img src="assets/ecosystem.svg" alt="GOWTHAM.OS — The Living Ecosystem" width="100%">
@@ -31,7 +44,7 @@
 
 ---
 
-## SHIPPED PRODUCTS & LABS
+## Shipped Products & Labs
 
 <div align="center">
 
@@ -46,27 +59,48 @@
 
 </div>
 
-| Project | What it does |
-|---|---|
-| **[VYNTRIX](https://github.com/Gowthamkumar09/VYNTRIX)** | 25-agent autonomous engineering organisation — ships verified commits daily, publishes each generated app as its own repo |
-| **[Nexora](https://github.com/Gowthamkumar09/Nexora-control-with-ai-bot)** | AI control system, real-time bot interface |
-| **[RepoForge](https://github.com/Gowthamkumar09/repoforge)** | 12-agent autonomous app builder + portfolio catalogue |
-| **[ApplyPilot](https://github.com/Gowthamkumar09/ApplyPilot)** | AI job-application copilot |
-| **[GOWTHAM.OS](https://github.com/Gowthamkumar09/gowtham-os)** | This living ecosystem portfolio — template, anyone can use it |
+| Project | What it does | Stack |
+|---|---|---|
+| **[VYNTRIX](https://github.com/Gowthamkumar09/VYNTRIX)** | 25-agent autonomous engineering organisation, daily verified commits, new repo per generated app | TypeScript, Fastify, React, Groq |
+| **[Nexora](https://github.com/Gowthamkumar09/Nexora-control-with-ai-bot)** | AI control system, real-time bot interface | Python, FastAPI, WebSockets, Kotlin |
+| **[RepoForge](https://github.com/Gowthamkumar09/repoforge)** | 12-agent autonomous app builder + catalogue | JavaScript, Node.js |
+| **[ApplyPilot](https://github.com/Gowthamkumar09/ApplyPilot)** | AI job-application copilot | Python, FastAPI, React, Groq |
+| **[GOWTHAM.OS](https://github.com/Gowthamkumar09/gowtham-os)** | Living ecosystem portfolio — open template | Three.js, JavaScript |
 
-## VYNTRIX — 25 AGENTS
+---
+
+## VYNTRIX — How It Works
+
+```mermaid
+flowchart TD
+    A[Global feeds<br/>GitHub · Hacker News · ArXiv · Dev.to] --> B[Discovery + dedupe]
+    B --> C[Opportunity scoring<br/>Groq gpt-oss-120b]
+    C --> D[25-agent orchestration<br/>+ software factory]
+    D --> E{Guardrails + build + tests}
+    E -- pass --> F[Verified commit to main<br/>+ new repo per app]
+    E -- fail --> G[Rolled back<br/>reason recorded]
+    F --> H[Daily report]
+    G --> H
+```
 
 **Think** · Idea Intelligence · Research · Product Strategist · Software Architect
 **Build** · Frontend · Backend · Database · C · C++ · Python · Java · JavaScript · AI/ML · Generative AI
 **Verify** · Testing · Debugging · Security · Performance · Quality Monitoring
 **Ship** · Documentation · GitHub · Deployment · DevOps · Dependency Management · Release Management
 
-```text
-Discovery -> Deduplication -> Opportunity Scoring -> Agent Orchestration
--> Guardrails + Build + Tests -> Verified Commits -> Daily Report
-```
+<details>
+<summary><b>Safety layer — why the autonomy is trustworthy</b></summary>
 
-## ACHIEVEMENTS
+API auth token · CORS allowlist · input validation · secret redaction ·
+patch guardrails (no unexecuted tests, unbounded caches, arbitrary file reads,
+secret logging) · per-agent evals · shared-memory dedupe ·
+loud failure instead of fake green.
+
+</details>
+
+---
+
+## Achievements
 
 <div align="center">
 
@@ -74,31 +108,42 @@ Discovery -> Deduplication -> Opportunity Scoring -> Agent Orchestration
 
 </div>
 
-## COMMIT STUDIO
+## Commit Studio
 
 <div align="center">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Gowthamkumar09&show_icons=true&theme=tokyonight&hide_border=true)
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Gowthamkumar09&theme=tokyonight&hide_border=true)
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gowthamkumar09&layout=compact&theme=tokyonight&hide_border=true)
 
 ![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Gowthamkumar09&theme=tokyo-night&hide_border=true)
 
 </div>
 
-## STACK
+## Stack
 
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/Gowthamkumar09/VYNTRIX)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/Gowthamkumar09/ApplyPilot)
-[![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://github.com/Gowthamkumar09/VYNTRIX)
-[![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)](https://github.com/Gowthamkumar09/gowtham-os)
-[![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)](https://github.com/Gowthamkumar09/VYNTRIX)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/Gowthamkumar09/VYNTRIX)
-[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/Gowthamkumar09/VYNTRIX/actions)
+<div align="center">
+
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/Gowthamkumar09/VYNTRIX)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Gowthamkumar09/ApplyPilot)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://github.com/Gowthamkumar09/VYNTRIX)
+[![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)](https://github.com/Gowthamkumar09/VYNTRIX)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://github.com/Gowthamkumar09/ApplyPilot)
+[![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)](https://github.com/Gowthamkumar09/gowtham-os)
+[![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)](https://github.com/Gowthamkumar09/VYNTRIX)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/Gowthamkumar09/VYNTRIX)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/Gowthamkumar09/VYNTRIX/actions)
+[![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://github.com/Gowthamkumar09/VYNTRIX)
+
+</div>
 
 ---
 
 <div align="center">
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a2e22,50:0b1530,100:1a1033&height=110&section=footer&text=ECOSYSTEM%20ONLINE&fontSize=26&fontColor=7ee8a2&animation=twinkling" width="100%">
 
-<sub>Autonomous systems, shipped daily.</sub>
+<sub>Autonomous systems, shipped daily · Open to AIML opportunities and collaboration</sub>
+
 </div>
