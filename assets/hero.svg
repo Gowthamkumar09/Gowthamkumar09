@@ -8,11 +8,11 @@
 <g fill="none" stroke="#ffffff"><ellipse cx="930" cy="240" rx="145" ry="46" transform="rotate(-18 930 240)"/></g>
 <circle r="8" fill="#ffffff"><animateMotion dur="7s" repeatCount="indefinite" path="M785,240 a145,46 -18 1,0 290,0 a145,46 -18 1,0 -290,0"/></circle>
 <g font-family="ui-monospace,Menlo,monospace"><circle cx="82" cy="82" r="7" fill="#ffffff"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle><text x="102" y="88" font-size="15" letter-spacing="3" fill="#a9bdd6">ECOSYSTEM ONLINE</text></g>
-<text x="76" y="196" font-family="Helvetica,Arial" font-size="86" font-weight="700" letter-spacing="1" fill="url(#name)">GOWTHAM</text>
-<text x="80" y="252" font-family="Helvetica,Arial" font-size="86" font-weight="700" letter-spacing="1" fill="#fff">KUMAR<tspan fill="#ffffff">.</tspan></text>
+<text x="76" y="180" font-family="Helvetica,Arial" font-size="72" font-weight="700" letter-spacing="1" fill="url(#name)">GOWTHAM</text>
+<text x="80" y="262" font-family="Helvetica,Arial" font-size="72" font-weight="700" letter-spacing="1" fill="#fff">KUMAR<tspan fill="#ffffff">.</tspan></text>
 <text x="82" y="306" font-family="ui-monospace,Menlo,monospace" font-size="19" letter-spacing="2" fill="#e8e8e8">AI DEVELOPER · MULTI-AGENT SYSTEMS · AIML</text>
 <text x="82" y="344" font-family="Helvetica,Arial" font-size="21" fill="#8a93a5">Autonomous intelligence. Infinite engineering.</text>
 <g font-family="ui-monospace,Menlo,monospace" font-size="14">
 <g><rect x="76" y="410" width="210" height="76" rx="36" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".45"/><text x="100" y="440" fill="#8a93a5">PROJECTS</text><text x="100" y="470" font-size="30" fill="#fff">23</text></g>
 <g><rect x="306" y="410" width="210" height="76" rx="36" fill="#ffffff" fill-opacity=".05" stroke="#d9d9d9" stroke-opacity=".45"/><text x="330" y="440" fill="#8a93a5">AGENTS</text><text x="330" y="470" font-size="30" fill="#d9d9d9">25</text></g>
-<g><rect x="536" y="410" width="260" height="76" rx="36" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".45"/><text x="560" y="440" fill="#8a93a5">SHIPS</text><text x="560" y="470" font-size="26" fill="#ffffff">DAILY · 06:00 IST</text></g></g></svg>
+<g><rect x="536" y="410" width="320" height="76" rx="36" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".45"/><text x="560" y="440" fill="#8a93a5">SHIPS</text><text x="560" y="470" font-size="26" fill="#ffffff">DAILY 06:00 IST</text></g></g></svg>
