@@ -24,6 +24,8 @@ as its own public repository.
 **Focus** · Multi-agent orchestration · LLM tooling · Autonomous factories
 **Principle** · Honest systems — guardrails, evals, no fake green
 
+Built using multiple AI tools — orchestrated, reviewed and shipped by me.
+
 ---
 
 ## 02 — The Living Ecosystem
