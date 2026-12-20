@@ -101,3 +101,16 @@ secret redaction and loud failure instead of fake green.
 <sub>Autonomous systems, shipped daily · Open to AIML opportunities and collaboration</sub>
 
 </div>
+
+<!-- LIVE-AI:START -->
+<div align="center">
+
+<img src="assets/live-ai.svg" alt="Live AI profile" width="900"/>
+
+[![Talk to VYNTRIX](https://img.shields.io/badge/%E2%97%8F_TALK_TO_MY_AI-000000?style=for-the-badge)](https://vyntrix-r3ce.onrender.com)
+[![Portfolio](https://img.shields.io/badge/GOWTHAM.OS_PORTFOLIO-ffffff?style=for-the-badge&logoColor=black)](https://gowthamkumar09.github.io/gowtham-os/)
+
+<sub>Auto-updated every 6 hours by GitHub Actions · latest VYNTRIX commit <code>7e49132</code> · 20 Dec 2026, 05:38 PM IST</sub>
+
+</div>
+<!-- LIVE-AI:END -->

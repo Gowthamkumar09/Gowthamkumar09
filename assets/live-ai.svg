@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-label="Live AI profile status">
+<style>
+  .line { font: 500 19px ui-monospace, SFMono-Regular, Menlo, monospace; opacity: 0; animation: show .4s forwards; }
+  .title { font: 700 30px Helvetica, Arial, sans-serif; fill: #fff; letter-spacing: 4px; }
+  .sub { font: 500 13px Helvetica, Arial, sans-serif; fill: #a3a3a3; letter-spacing: 3px; }
+  .pill { font: 600 14px Helvetica, Arial, sans-serif; fill: #000; }
+  @keyframes show { to { opacity: 1; } }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+  .dot { animation: pulse 1.6s infinite; }
+</style>
+<rect x="2" y="2" width="896" height="336" rx="32" fill="#050505" stroke="#262626" stroke-width="2"/>
+<circle cx="52" cy="54" r="7" fill="#8affc1" class="dot"/>
+<text x="72" y="64" class="title">LIVE AI PROFILE</text>
+<text x="48" y="98" class="sub">GOWTHAM KUMAR · UPDATED 20 DEC 2026, 05:38 PM IST</text>
+<text x="48" y="150" class="line" fill="#8affc1" style="animation-delay:0.0s">$ vyntrix status</text>
+<text x="48" y="184" class="line" fill="#f5f5f5" style="animation-delay:0.9s">25 agents online · ships daily 06:00 IST</text>
+<text x="48" y="218" class="line" fill="#d4d4d4" style="animation-delay:1.8s">latest: docs(reports): daily engineering report 2026-12-20</text>
+<text x="48" y="252" class="line" fill="#a3a3a3" style="animation-delay:2.7s">commit 7e49132 · 26 public repos · 1 star</text>
+
+<rect x="48" y="282" width="238" height="36" rx="18" fill="#ffffff"/>
+<text x="72" y="305" class="pill">● VYNTRIX LIVE</text>
+<rect x="302" y="282" width="300" height="36" rx="18" fill="none" stroke="#404040"/>
+<text x="326" y="305" class="pill" fill="#fff" style="fill:#fff">CLICK BELOW TO TALK TO IT</text>
+</svg>
