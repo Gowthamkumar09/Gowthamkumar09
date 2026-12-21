@@ -73,10 +73,15 @@ secret redaction and loud failure instead of fake green.
 
 ## 04 — Contributions
 
-<img src="https://ghchart.rshah.org/Gowthamkumar09" width="100%" alt="Contribution graph">
+<!-- CONTRIBUTIONS:START -->
+<div align="center">
 
+<img src="assets/contributions.svg" width="100%" alt="375 contributions in the last year">
 
-<sub>318 contributions in the last year</sub>
+<sub>375 contributions in the last year · auto-updated 21 Dec 2026, 08:21 AM IST</sub>
+
+</div>
+<!-- CONTRIBUTIONS:END -->
 
 ---
 
@@ -110,7 +115,7 @@ secret redaction and loud failure instead of fake green.
 [![Talk to VYNTRIX](https://img.shields.io/badge/%E2%97%8F_TALK_TO_MY_AI-000000?style=for-the-badge)](https://vyntrix-r3ce.onrender.com)
 [![Portfolio](https://img.shields.io/badge/GOWTHAM.OS_PORTFOLIO-ffffff?style=for-the-badge&logoColor=black)](https://gowthamkumar09.github.io/gowtham-os/)
 
-<sub>Auto-updated every 6 hours by GitHub Actions · latest VYNTRIX commit <code>7e49132</code> · 20 Dec 2026, 05:38 PM IST</sub>
+<sub>Auto-updated every 6 hours by GitHub Actions · latest VYNTRIX commit <code>8fee1b6</code> · 21 Dec 2026, 08:21 AM IST</sub>
 
 </div>
 <!-- LIVE-AI:END -->

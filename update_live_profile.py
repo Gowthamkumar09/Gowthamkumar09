@@ -6,12 +6,13 @@ fetches public GitHub data, redraws assets/live-ai.svg (animated terminal),
 refreshes the marked README section, and writes assets/live.json.
 No secrets needed for public data; GITHUB_TOKEN is used if present (rate limits).
 """
-import argparse, html, json, os, sys, urllib.request
+import argparse, html, json, os, re, sys, urllib.request
 from datetime import datetime, timezone, timedelta
 
 USER = "Gowthamkumar09"
 IST = timezone(timedelta(hours=5, minutes=30))
 START, END = "<!-- LIVE-AI:START -->", "<!-- LIVE-AI:END -->"
+CSTART, CEND = "<!-- CONTRIBUTIONS:START -->", "<!-- CONTRIBUTIONS:END -->"
 
 
 def get(url):
@@ -94,6 +95,72 @@ def readme_section(d):
 {END}"""
 
 
+def fetch_contributions():
+    """Real contribution calendar from GitHub's public contributions fragment."""
+    req = urllib.request.Request(f"https://github.com/users/{USER}/contributions",
+                                 headers={"User-Agent": "live-ai-profile"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        page = r.read().decode("utf-8", "replace")
+    m = re.search(r"([\d,]+)\s+contributions", page)
+    total = int(m.group(1).replace(",", "")) if m else 0
+    days = [(d, int(l)) for d, l in
+            re.findall(r'data-date="([0-9-]+)"[^>]*data-level="([0-4])"', page)]
+    if not days:  # attribute order fallback
+        days = [(d, int(l)) for l, d in
+                re.findall(r'data-level="([0-4])"[^>]*data-date="([0-9-]+)"', page)]
+    days.sort()
+    return {"total": total, "days": days}
+
+
+def render_contributions_svg(c):
+    days = c["days"]
+    # GitHub weeks start Sunday; pad first week to the weekday of first day.
+    from datetime import date as _date
+    first = _date.fromisoformat(days[0][0]) if days else _date.today()
+    pad = (first.weekday() + 1) % 7
+    cells = [None] * pad + days
+    weeks = (len(cells) + 6) // 7
+    cell, gap, x0, y0 = 13, 3, 48, 92
+    width = x0 * 2 + weeks * (cell + gap)
+    shades = ["#1a1a1a", "#4d4d4d", "#8a8a8a", "#c8c8c8", "#ffffff"]
+    rects = ""
+    months = ""
+    seen = set()
+    for i, item in enumerate(cells):
+        if item is None:
+            continue
+        d, level = item
+        col, row = divmod(i, 7)
+        x, y = x0 + col * (cell + gap), y0 + row * (cell + gap)
+        rects += f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="3" fill="{shades[level]}"><title>{d}</title></rect>\n'
+        mon = d[:7]
+        if mon not in seen and int(d[8:]) <= 7:
+            seen.add(mon)
+            label = _date.fromisoformat(d).strftime("%b")
+            months += f'<text x="{x}" y="{y0 - 12}" class="mon">{label}</text>\n'
+    height = y0 + 7 * (cell + gap) + 58
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{c["total"]} contributions in the last year">
+<style>
+  .mon {{ font: 500 13px Helvetica, Arial, sans-serif; fill: #a3a3a3; }}
+  .count {{ font: 600 20px Helvetica, Arial, sans-serif; fill: #ffffff; }}
+</style>
+<rect x="2" y="2" width="{width - 4}" height="{height - 4}" rx="24" fill="#050505" stroke="#262626" stroke-width="2"/>
+{months}{rects}<text x="{width // 2}" y="{height - 22}" text-anchor="middle" class="count">{c["total"]} contributions in the last year</text>
+</svg>
+'''
+
+
+def contributions_section(c, updated_at):
+    return f"""{CSTART}
+<div align="center">
+
+<img src="assets/contributions.svg" width="100%" alt="{c['total']} contributions in the last year">
+
+<sub>{c['total']} contributions in the last year · auto-updated {esc(updated_at)}</sub>
+
+</div>
+{CEND}"""
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--demo-json", help="render from a JSON file instead of the API (testing)")
@@ -103,6 +170,16 @@ def main():
     assets = os.path.join(args.out, "assets")
     os.makedirs(assets, exist_ok=True)
     open(os.path.join(assets, "live-ai.svg"), "w").write(render_svg(data))
+    if not args.demo_json:
+        try:
+            contrib = fetch_contributions()
+            data["contributions_last_year"] = contrib["total"]
+            open(os.path.join(assets, "contributions.svg"), "w").write(render_contributions_svg(contrib))
+        except Exception as e:  # keep last good graph, never break the card
+            print("contributions fetch failed, keeping previous graph:", e)
+            contrib = None
+    else:
+        contrib = None
     json.dump(data, open(os.path.join(assets, "live.json"), "w"), indent=2)
     readme_path = os.path.join(args.out, "README.md")
     if os.path.exists(readme_path):
@@ -112,6 +189,8 @@ def main():
             readme = readme.split(START)[0] + section + readme.split(END, 1)[1]
         else:
             readme = readme.rstrip() + "\n\n" + section + "\n"
+        if contrib and CSTART in readme and CEND in readme:
+            readme = readme.split(CSTART)[0] + contributions_section(contrib, data["updated_at"]) + readme.split(CEND, 1)[1]
         open(readme_path, "w").write(readme)
     print("live-ai updated:", data["updated_at"], data["latest_commit_sha"])
 
