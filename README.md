@@ -2,7 +2,7 @@
 
 <img src="assets/hero.svg" alt="Gowtham Kumar — AI Developer" width="100%">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=700&lines=Building+autonomous+multi-agent+systems;25+agents+ship+verified+code+daily;14+worlds.+One+living+ecosystem.)](https://github.com/Gowthamkumar09/VYNTRIX)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=700&lines=Building+autonomous+multi-agent+systems;25+agents+ship+verified+code+daily;34+repos.+One+living+ecosystem.)](https://github.com/Gowthamkumar09/VYNTRIX)
 
 <a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-ai.svg" width="210"></a>
 <a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-agents.svg" width="210"></a>
@@ -31,10 +31,10 @@ Built using multiple AI tools — orchestrated, reviewed and shipped by me.
 ## 02 — The Living Ecosystem
 
 <a href="https://gowthamkumar09.github.io/gowtham-os/">
-  <img src="assets/ecosystem.svg" alt="GOWTHAM.OS — The Living Ecosystem" width="100%">
+  <img src="assets/ecosystem.svg" alt="Gowtham Github Portfolio — The Living Ecosystem" width="100%">
 </a>
 
-<sub>Click to enter · 360° view · Touch VYNTRIX, its 25 agents orbit it</sub>
+<sub>Click to enter · 34 repos (18 active + 16 archived) · Recruiter mode · Touch VYNTRIX, its 25 agents orbit it</sub>
 
 ---
 
@@ -48,7 +48,7 @@ Built using multiple AI tools — orchestrated, reviewed and shipped by me.
 [![Nexora](https://img.shields.io/badge/NEXORA-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/Nexora-control-with-ai-bot)
 [![RepoForge](https://img.shields.io/badge/REPOFORGE-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/repoforge)
 [![ApplyPilot](https://img.shields.io/badge/APPLYPILOT-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/ApplyPilot)
-[![GOWTHAM.OS](https://img.shields.io/badge/GOWTHAM.OS-ffffff?style=for-the-badge)](https://github.com/Gowthamkumar09/gowtham-os)
+[![Gowtham Github Portfolio](https://img.shields.io/badge/GOWTHAM_GITHUB_PORTFOLIO-ffffff?style=for-the-badge)](https://github.com/Gowthamkumar09/gowtham-os)
 [![Opportunity Lab](https://img.shields.io/badge/OPPORTUNITY_LAB-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/opportunity-lab)
 
 ---
@@ -114,7 +114,7 @@ secret redaction and loud failure instead of fake green.
 <img src="assets/live-ai.svg" alt="Live AI profile" width="900"/>
 
 [![Talk to VYNTRIX](https://img.shields.io/badge/%E2%97%8F_TALK_TO_MY_AI-000000?style=for-the-badge)](https://vyntrix-r3ce.onrender.com)
-[![Portfolio](https://img.shields.io/badge/GOWTHAM.OS_PORTFOLIO-ffffff?style=for-the-badge&logoColor=black)](https://gowthamkumar09.github.io/gowtham-os/)
+[![Portfolio](https://img.shields.io/badge/GOWTHAM_GITHUB_PORTFOLIO-ffffff?style=for-the-badge&logoColor=black)](https://gowthamkumar09.github.io/gowtham-os/)
 
 <sub>Auto-updated daily by GitHub Actions · latest VYNTRIX commit <code>cfe8de0</code> · 22 Dec 2026, 01:10 PM IST</sub>
 

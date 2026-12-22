@@ -87,7 +87,7 @@ def readme_section(d):
 <img src="assets/live-ai.svg" alt="Live AI profile" width="900"/>
 
 [![Talk to VYNTRIX](https://img.shields.io/badge/%E2%97%8F_TALK_TO_MY_AI-000000?style=for-the-badge)](https://vyntrix-r3ce.onrender.com)
-[![Portfolio](https://img.shields.io/badge/GOWTHAM.OS_PORTFOLIO-ffffff?style=for-the-badge&logoColor=black)](https://gowthamkumar09.github.io/gowtham-os/)
+[![Portfolio](https://img.shields.io/badge/GOWTHAM_GITHUB_PORTFOLIO-ffffff?style=for-the-badge&logoColor=black)](https://gowthamkumar09.github.io/gowtham-os/)
 
 <sub>Auto-updated daily by GitHub Actions · latest VYNTRIX commit <code>{esc(d['latest_commit_sha'])}</code> · {esc(d['updated_at'])}</sub>
 
