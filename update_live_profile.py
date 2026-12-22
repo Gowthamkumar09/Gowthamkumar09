@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Regenerate the LIVE AI card on Gowthamkumar09's GitHub profile.
 
-Stdlib only. Runs in GitHub Actions (see live-ai-workflow.yml) every 6 hours:
+Stdlib only. Runs in GitHub Actions (.github/workflows/live-ai.yml) daily at 07:00 IST:
 fetches public GitHub data, redraws assets/live-ai.svg (animated terminal),
 refreshes the marked README section, and writes assets/live.json.
 No secrets needed for public data; GITHUB_TOKEN is used if present (rate limits).
@@ -89,7 +89,7 @@ def readme_section(d):
 [![Talk to VYNTRIX](https://img.shields.io/badge/%E2%97%8F_TALK_TO_MY_AI-000000?style=for-the-badge)](https://vyntrix-r3ce.onrender.com)
 [![Portfolio](https://img.shields.io/badge/GOWTHAM.OS_PORTFOLIO-ffffff?style=for-the-badge&logoColor=black)](https://gowthamkumar09.github.io/gowtham-os/)
 
-<sub>Auto-updated every 6 hours by GitHub Actions · latest VYNTRIX commit <code>{esc(d['latest_commit_sha'])}</code> · {esc(d['updated_at'])}</sub>
+<sub>Auto-updated daily by GitHub Actions · latest VYNTRIX commit <code>{esc(d['latest_commit_sha'])}</code> · {esc(d['updated_at'])}</sub>
 
 </div>
 {END}"""
