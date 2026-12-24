@@ -10,7 +10,7 @@
 
 
 <a href="https://gowthamkumar09.github.io/gowtham-os/"><img src="assets/btn-ecosystem.svg" width="210"></a>
-<a href="https://vyntrix-r3ce.onrender.com"><img src="assets/btn-vyntheryx.svg" width="210"></a>
+<a href="https://vyntheryx.onrender.com"><img src="assets/btn-vyntheryx.svg" width="210"></a>
 
 
 ### I build autonomous AI systems that ship real software — not demos.
@@ -113,7 +113,7 @@ secret redaction and loud failure instead of fake green.
 
 <img src="assets/live-ai.svg" alt="Live AI profile" width="900"/>
 
-[![Talk to VYNTHERYX](https://img.shields.io/badge/%E2%97%8F_TALK_TO_MY_AI-000000?style=for-the-badge)](https://vyntrix-r3ce.onrender.com)
+[![Talk to VYNTHERYX](https://img.shields.io/badge/%E2%97%8F_TALK_TO_MY_AI-000000?style=for-the-badge)](https://vyntheryx.onrender.com)
 [![Portfolio](https://img.shields.io/badge/GOWTHAM_GITHUB_PORTFOLIO-ffffff?style=for-the-badge&logoColor=black)](https://gowthamkumar09.github.io/gowtham-os/)
 
 <sub>Auto-updated daily by GitHub Actions · latest VYNTHERYX commit <code>919182a</code> · 23 Dec 2026, 12:59 PM IST</sub>
