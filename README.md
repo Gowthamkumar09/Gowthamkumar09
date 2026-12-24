@@ -2,20 +2,20 @@
 
 <img src="assets/hero.svg" alt="Gowtham Kumar — AI Developer" width="100%">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=700&lines=Building+autonomous+multi-agent+systems;25+agents+ship+verified+code+daily;34+repos.+One+living+ecosystem.)](https://github.com/Gowthamkumar09/VYNTRIX)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=700&lines=Building+autonomous+multi-agent+systems;25+agents+ship+verified+code+daily;34+repos.+One+living+ecosystem.)](https://github.com/Gowthamkumar09/VYNTHERYX)
 
-<a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-ai.svg" width="210"></a>
-<a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-agents.svg" width="210"></a>
+<a href="https://github.com/Gowthamkumar09/VYNTHERYX"><img src="assets/btn-ai.svg" width="210"></a>
+<a href="https://github.com/Gowthamkumar09/VYNTHERYX"><img src="assets/btn-agents.svg" width="210"></a>
 <a href="https://github.com/Gowthamkumar09/ApplyPilot"><img src="assets/btn-aiml.svg" width="210"></a>
 
 
 <a href="https://gowthamkumar09.github.io/gowtham-os/"><img src="assets/btn-ecosystem.svg" width="210"></a>
-<a href="https://vyntrix-r3ce.onrender.com"><img src="assets/btn-vyntrix.svg" width="210"></a>
+<a href="https://vyntrix-r3ce.onrender.com"><img src="assets/btn-vyntheryx.svg" width="210"></a>
 
 
 ### I build autonomous AI systems that ship real software — not demos.
 
-**VYNTRIX**, my flagship, is a 25-agent engineering organisation.
+**VYNTHERYX**, my flagship, is a 25-agent engineering organisation.
 It discovers real problems, scores them, generates code,
 passes guardrails and tests, and commits verified work
 **every day at 06:00 IST** — publishing each generated app
@@ -34,13 +34,13 @@ Built using multiple AI tools — orchestrated, reviewed and shipped by me.
   <img src="assets/ecosystem.svg" alt="Gowtham Github Portfolio — The Living Ecosystem" width="100%">
 </a>
 
-<sub>Click to enter · 34 repos (18 active + 16 archived) · Recruiter mode · Touch VYNTRIX, its 25 agents orbit it</sub>
+<sub>Click to enter · 34 repos (18 active + 16 archived) · Recruiter mode · Touch VYNTHERYX, its 25 agents orbit it</sub>
 
 ---
 
 ## 03 — Shipped Products & Labs
 
-<a href="https://github.com/Gowthamkumar09/VYNTRIX">
+<a href="https://github.com/Gowthamkumar09/VYNTHERYX">
   <img src="assets/projects.svg" alt="Shipped products" width="100%">
 </a>
 
@@ -53,13 +53,13 @@ Built using multiple AI tools — orchestrated, reviewed and shipped by me.
 
 ---
 
-<img src="assets/agents.svg" alt="VYNTRIX 25 agents" width="100%">
+<img src="assets/agents.svg" alt="VYNTHERYX 25 agents" width="100%">
 
 <sub>Guardrails · Per-agent evals · Secret redaction · Loud failure instead of fake green</sub>
 
 ---
 
-## VYNTRIX in Depth
+## VYNTHERYX in Depth
 
 **25 agents. One autonomous engineering organisation.**
 
@@ -88,17 +88,17 @@ secret redaction and loud failure instead of fake green.
 
 ## 05 — Stack
 
-<a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-typescript.svg" width="210"></a>
+<a href="https://github.com/Gowthamkumar09/VYNTHERYX"><img src="assets/btn-typescript.svg" width="210"></a>
 <a href="https://github.com/Gowthamkumar09/ApplyPilot"><img src="assets/btn-python.svg" width="180"></a>
-<a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-react.svg" width="170"></a>
+<a href="https://github.com/Gowthamkumar09/VYNTHERYX"><img src="assets/btn-react.svg" width="170"></a>
 
-<a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-fastify.svg" width="180"></a>
+<a href="https://github.com/Gowthamkumar09/VYNTHERYX"><img src="assets/btn-fastify.svg" width="180"></a>
 <a href="https://github.com/Gowthamkumar09/ApplyPilot"><img src="assets/btn-fastapi.svg" width="180"></a>
 <a href="https://github.com/Gowthamkumar09/gowtham-os"><img src="assets/btn-threejs.svg" width="180"></a>
 
-<a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-groq.svg" width="150"></a>
-<a href="https://github.com/Gowthamkumar09/VYNTRIX"><img src="assets/btn-docker.svg" width="170"></a>
-<a href="https://github.com/Gowthamkumar09/VYNTRIX/actions"><img src="assets/btn-actions.svg" width="250"></a>
+<a href="https://github.com/Gowthamkumar09/VYNTHERYX"><img src="assets/btn-groq.svg" width="150"></a>
+<a href="https://github.com/Gowthamkumar09/VYNTHERYX"><img src="assets/btn-docker.svg" width="170"></a>
+<a href="https://github.com/Gowthamkumar09/VYNTHERYX/actions"><img src="assets/btn-actions.svg" width="250"></a>
 
 ---
 
@@ -113,10 +113,10 @@ secret redaction and loud failure instead of fake green.
 
 <img src="assets/live-ai.svg" alt="Live AI profile" width="900"/>
 
-[![Talk to VYNTRIX](https://img.shields.io/badge/%E2%97%8F_TALK_TO_MY_AI-000000?style=for-the-badge)](https://vyntrix-r3ce.onrender.com)
+[![Talk to VYNTHERYX](https://img.shields.io/badge/%E2%97%8F_TALK_TO_MY_AI-000000?style=for-the-badge)](https://vyntrix-r3ce.onrender.com)
 [![Portfolio](https://img.shields.io/badge/GOWTHAM_GITHUB_PORTFOLIO-ffffff?style=for-the-badge&logoColor=black)](https://gowthamkumar09.github.io/gowtham-os/)
 
-<sub>Auto-updated daily by GitHub Actions · latest VYNTRIX commit <code>919182a</code> · 23 Dec 2026, 12:59 PM IST</sub>
+<sub>Auto-updated daily by GitHub Actions · latest VYNTHERYX commit <code>919182a</code> · 23 Dec 2026, 12:59 PM IST</sub>
 
 </div>
 <!-- LIVE-AI:END -->
@@ -133,7 +133,7 @@ secret redaction and loud failure instead of fake green.
 | AI tool | Role |
 |---|---|
 | **Muse** (Meta AI agent) | Code reviews, fixes, security hardening and profile/portfolio work — commits via the Muse GitHub App |
-| **Antigravity** | Initial build environment for VYNTRIX and early project scaffolding |
+| **Antigravity** | Initial build environment for VYNTHERYX and early project scaffolding |
 | **ChatGPT** | Ideation, explanations and drafting support |
 
 <sub>Honest credit, no fake accounts: Antigravity and ChatGPT do not have GitHub accounts here, so they cannot appear in GitHub's Contributors sidebar — that sidebar only lists accounts that authored commits. Muse's work lands through the GitHub App. Direction, decisions, review and ownership are Gowtham's.</sub>

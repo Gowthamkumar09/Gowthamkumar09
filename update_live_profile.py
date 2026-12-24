@@ -28,13 +28,16 @@ def get(url):
 def fetch():
     user = get(f"https://api.github.com/users/{USER}")
     repos = get(f"https://api.github.com/users/{USER}/repos?per_page=100&sort=pushed")
-    commits = get(f"https://api.github.com/repos/{USER}/VYNTRIX/commits?per_page=3")
+    try:  # flagship renamed VYNTRIX -> VYNTHERYX 2026-12-24
+        commits = get(f"https://api.github.com/repos/{USER}/VYNTHERYX/commits?per_page=3")
+    except Exception:
+        commits = get(f"https://api.github.com/repos/{USER}/VYNTRIX/commits?per_page=3")
     active = [r for r in repos if not r.get("archived") and not r.get("fork")]
     return {
         "public_repos": user["public_repos"],
         "followers": user["followers"],
         "stars": sum(r.get("stargazers_count", 0) for r in repos),
-        "latest_repo": active[0]["name"] if active else "VYNTRIX",
+        "latest_repo": (active[0]["name"].replace("VYNTRIX", "VYNTHERYX") if active else "VYNTHERYX"),
         "latest_commit": commits[0]["commit"]["message"].splitlines()[0][:64],
         "latest_commit_sha": commits[0]["sha"][:7],
         "latest_commit_at": commits[0]["commit"]["author"]["date"],
@@ -48,7 +51,7 @@ def esc(s):
 
 def render_svg(d):
     lines = [
-        ("$ vyntrix status", "#8affc1"),
+        ("$ vyntheryx status", "#8affc1"),
         (f"25 agents online · ships daily 06:00 IST", "#f5f5f5"),
         (f"latest: {d['latest_commit']}", "#d4d4d4"),
         (f"commit {d['latest_commit_sha']} · {d['public_repos']} public repos · {d['stars']} star{'s' if d['stars'] != 1 else ''}", "#a3a3a3"),
@@ -73,7 +76,7 @@ def render_svg(d):
 <text x="48" y="98" class="sub">GOWTHAM KUMAR · UPDATED {esc(d['updated_at'].upper())}</text>
 {text}
 <rect x="48" y="282" width="238" height="36" rx="18" fill="#ffffff"/>
-<text x="72" y="305" class="pill">● VYNTRIX LIVE</text>
+<text x="72" y="305" class="pill">● VYNTHERYX LIVE</text>
 <rect x="302" y="282" width="300" height="36" rx="18" fill="none" stroke="#404040"/>
 <text x="326" y="305" class="pill" fill="#fff" style="fill:#fff">CLICK BELOW TO TALK TO IT</text>
 </svg>
@@ -86,10 +89,10 @@ def readme_section(d):
 
 <img src="assets/live-ai.svg" alt="Live AI profile" width="900"/>
 
-[![Talk to VYNTRIX](https://img.shields.io/badge/%E2%97%8F_TALK_TO_MY_AI-000000?style=for-the-badge)](https://vyntrix-r3ce.onrender.com)
+[![Talk to VYNTHERYX](https://img.shields.io/badge/%E2%97%8F_TALK_TO_MY_AI-000000?style=for-the-badge)](https://vyntrix-r3ce.onrender.com)
 [![Portfolio](https://img.shields.io/badge/GOWTHAM_GITHUB_PORTFOLIO-ffffff?style=for-the-badge&logoColor=black)](https://gowthamkumar09.github.io/gowtham-os/)
 
-<sub>Auto-updated daily by GitHub Actions · latest VYNTRIX commit <code>{esc(d['latest_commit_sha'])}</code> · {esc(d['updated_at'])}</sub>
+<sub>Auto-updated daily by GitHub Actions · latest VYNTHERYX commit <code>{esc(d['latest_commit_sha'])}</code> · {esc(d['updated_at'])}</sub>
 
 </div>
 {END}"""
