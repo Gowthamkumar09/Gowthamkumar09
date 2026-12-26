@@ -19,7 +19,10 @@
 It discovers real problems, scores them, generates code,
 passes guardrails and tests, and commits verified work
 **every day at 06:00 IST** — publishing each generated app
-as its own public repository.
+as its own public repository. It also improves itself:
+2 of 10 daily slots propose its own new features, an ML
+patch predictor learns from every attempt, and a second
+AI model judges each patch before tests decide.
 
 **Focus** · Multi-agent orchestration · LLM tooling · Autonomous factories
 **Principle** · Honest systems — guardrails, evals, no fake green
@@ -66,6 +69,17 @@ Built using multiple AI tools — orchestrated, reviewed and shipped by me.
 Discovery from global feeds → opportunity scoring → agent orchestration →
 guardrails + tests → verified commits to main → daily report.
 Each generated application is published as its own public repository.
+
+**Self-improving (2026-12-26):** 2 of 10 daily slots are reserved for
+VYNTHERYX proposing its own features through a quality gate. Every patch
+attempt is logged to train an ML patch predictor (gradient boosting +
+logistic ensemble with hashed text embeddings — collecting data now,
+trains at 200+ real attempts, not trained yet). Muse Glimmer 1.5 30B
+judges each patch as a second opinion; guardrails + tests still decide.
+Free-first multi-provider fallback (Groq → Gemini → OpenRouter free → …)
+with circuit-breaker skips for no-credit providers, repair retries that
+feed real test failures back to the model, and a 12-minute daily budget
+cap with progress logs.
 
 Built using multiple AI tools, with per-agent evals, shared-memory dedupe,
 secret redaction and loud failure instead of fake green.
