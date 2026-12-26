@@ -85,7 +85,7 @@ cap with progress logs.
 → codebase memory recalls similar failures → a core agent advises →
 smart router picks the model → guardrails + security scanner + Glimmer
 judge + agent debate/voting (security veto) → auto tests + full suite
-(**149/149 API + 26 agent suites**) → verified commit, or an honest
+(**159/159 API + 26 agent suites**) → verified commit, or an honest
 deferred note in the daily report. Generated apps earn their own repo
 only through the quality gate; dedupe stops near-duplicates.
 
@@ -96,8 +96,16 @@ PR reviewer (drafts only, never posts alone) · Mission Control
 router · release-manager drafts. Public site is read-only for visitors;
 every control stays behind my operator token. First external PR
 (#12, manifest validation by @ashishdhillon) merged 2026-12-26.
-Honest limits: ML predictor not trained until 200+ attempts, debate is
-deterministic voting (not multi-round LLM argument), embeddings hashed
+**Next-level pack (2026-12-26, 19 advanced features total):** multi-round
+agent debate (voters see prior dissent, security veto holds) · sandbox
+execution (allowlisted commands, secrets stripped) · visual QA (mobile/
+tablet/desktop checks) · dependency upgrade bot (one at a time, rollback
+contract) · issue auto-triage (drafts only) · observability dashboard
+(traces, quota, agent success) · fine-tune pipeline (dataset export,
+not trained yet) · MCP plugin system (scoped permissions) · demo/social
+generator (drafts, approval-gated, never posts alone).
+Honest limits: ML predictor + fine-tune not trained until 200+ attempts,
+sandbox is process isolation (not a container), embeddings hashed
 offline — details in the VYNTHERYX README.
 
 Built using multiple AI tools, with per-agent evals, shared-memory dedupe,
