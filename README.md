@@ -81,6 +81,25 @@ with circuit-breaker skips for no-credit providers, repair retries that
 feed real test failures back to the model, and a 12-minute daily budget
 cap with progress logs.
 
+**Daily flow:** issues queue security-first (2 of 10 slots self-improve)
+→ codebase memory recalls similar failures → a core agent advises →
+smart router picks the model → guardrails + security scanner + Glimmer
+judge + agent debate/voting (security veto) → auto tests + full suite
+(**149/149 API + 26 agent suites**) → verified commit, or an honest
+deferred note in the daily report. Generated apps earn their own repo
+only through the quality gate; dedupe stops near-duplicates.
+
+**Advanced pack (2026-12-26):** agent debate + voting · codebase
+memory/RAG · self-healing CI · auto test generation · security scanner ·
+PR reviewer (drafts only, never posts alone) · Mission Control
+(goal → plan → tasks) · multi-repo health manager · smart provider
+router · release-manager drafts. Public site is read-only for visitors;
+every control stays behind my operator token. First external PR
+(#12, manifest validation by @ashishdhillon) merged 2026-12-26.
+Honest limits: ML predictor not trained until 200+ attempts, debate is
+deterministic voting (not multi-round LLM argument), embeddings hashed
+offline — details in the VYNTHERYX README.
+
 Built using multiple AI tools, with per-agent evals, shared-memory dedupe,
 secret redaction and loud failure instead of fake green.
 
