@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Gowtham Kumar — AI Developer" width="100%">
+<img src="assets/hero.svg?v=20261231" alt="Gowtham Kumar — AI Developer" width="100%">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=700&lines=Building+autonomous+multi-agent+systems;25+agents.+Verified+work+only.;Honest+systems.+No+fake+green.)](https://github.com/Gowthamkumar09/VYNTHERYX)
 
@@ -70,7 +70,7 @@ Good first issue open: [#41](https://github.com/Gowthamkumar09/VYNTHERYX/issues/
 | [**ApplyPilot**](https://github.com/Gowthamkumar09/ApplyPilot) | AI-powered resume analysis and job-application assistant. |
 | [**Opportunity Lab**](https://github.com/Gowthamkumar09/opportunity-lab) | Evidence-driven startup-idea validation for student founders. |
 
-<sub>51 public repositories as of 31 Dec 2026 — including generated apps that passed VYNTHERYX's quality gate, and archived earlier versions kept for honest history.</sub>
+<sub>51 public repositories as of 31 Dec 2026 (48 non-fork; owner view also counts private repos) — including generated apps that passed VYNTHERYX's quality gate, and archived earlier versions kept for honest history.</sub>
 
 ---
 
@@ -85,9 +85,9 @@ Quality over count — no duplicate or spam PRs, merged work matters.
 <!-- CONTRIBUTIONS:START -->
 <div align="center">
 
-<img src="assets/contributions.svg" width="100%" alt="Contribution graph">
+<img src="assets/contributions.svg?v=20261231" width="100%" alt="Contribution graph">
 
-<sub>Contribution graph snapshot · auto-updated 30 Dec 2026</sub>
+<sub>Contribution graph snapshot · 758 contributions · updated 31 Dec 2026</sub>
 
 </div>
 <!-- CONTRIBUTIONS:END -->

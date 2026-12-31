@@ -13,6 +13,6 @@
 <text x="82" y="306" font-family="ui-monospace,Menlo,monospace" font-size="19" letter-spacing="2" fill="#e8e8e8">AI DEVELOPER · MULTI-AGENT SYSTEMS · AIML</text>
 <text x="82" y="344" font-family="Helvetica,Arial" font-size="21" fill="#8a93a5">Autonomous intelligence. Infinite engineering.</text>
 <g font-family="ui-monospace,Menlo,monospace" font-size="14">
-<g><rect x="76" y="410" width="210" height="76" rx="36" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".45"/><text x="100" y="440" fill="#8a93a5">PROJECTS</text><text x="100" y="470" font-size="30" fill="#fff">23</text></g>
+<g><rect x="76" y="410" width="210" height="76" rx="36" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".45"/><text x="100" y="440" font-size="13" letter-spacing="1" fill="#8a93a5">PUBLIC REPOS</text><text x="100" y="470" font-size="30" fill="#fff">51</text></g>
 <g><rect x="306" y="410" width="210" height="76" rx="36" fill="#ffffff" fill-opacity=".05" stroke="#d9d9d9" stroke-opacity=".45"/><text x="330" y="440" fill="#8a93a5">AGENTS</text><text x="330" y="470" font-size="30" fill="#d9d9d9">25</text></g>
 <g><rect x="536" y="410" width="320" height="76" rx="36" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".45"/><text x="560" y="440" fill="#8a93a5">SHIPS</text><text x="560" y="470" font-size="26" fill="#ffffff">DAILY 06:00 IST</text></g></g></svg>
