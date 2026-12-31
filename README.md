@@ -85,9 +85,9 @@ Quality over count — no duplicate or spam PRs, merged work matters.
 <!-- CONTRIBUTIONS:START -->
 <div align="center">
 
-<img src="assets/contributions.svg?v=20261231" width="100%" alt="Contribution graph">
+<img src="assets/contributions.svg" width="100%" alt="796 contributions in the last year">
 
-<sub>Contribution graph snapshot · 758 contributions · updated 31 Dec 2026</sub>
+<sub>796 contributions in the last year · auto-updated 31 Dec 2026, 01:39 PM IST</sub>
 
 </div>
 <!-- CONTRIBUTIONS:END -->
@@ -119,10 +119,12 @@ Quality over count — no duplicate or spam PRs, merged work matters.
 <!-- LIVE-AI:START -->
 <div align="center">
 
+<img src="assets/live-ai.svg" alt="Live AI profile" width="900"/>
+
 [![Talk to VYNTHERYX](https://img.shields.io/badge/%E2%97%8F_TALK_TO_MY_AI-000000?style=for-the-badge)](https://vyntheryx.onrender.com)
 [![Portfolio](https://img.shields.io/badge/GOWTHAM_GITHUB_PORTFOLIO-ffffff?style=for-the-badge&logoColor=black)](https://gowthamkumar09.github.io/gowtham-os/)
 
-<sub>Profile refreshed 31 Dec 2026 · live cards auto-update daily by GitHub Actions</sub>
+<sub>Auto-updated daily by GitHub Actions · latest VYNTHERYX commit <code>669b2b3</code> · 31 Dec 2026, 01:39 PM IST</sub>
 
 </div>
 <!-- LIVE-AI:END -->
