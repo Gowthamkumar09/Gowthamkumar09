@@ -24,7 +24,7 @@ Built using multiple AI tools — orchestrated, reviewed and shipped by me.
 | Order | Project | What it is |
 |---|---|---|
 | 1 · First / minor | [**laptop-control-and-tracking-system**](https://github.com/Gowthamkumar09/laptop-control-and-tracking-system) | Smartphone-based remote laptop control, monitoring and tracking in Python. Where it started. |
-| 2 | [**Nexora**](https://github.com/Gowthamkumar09/Nexora-control-with-ai-bot) | Cloud server for remote laptop control with an AI bot. |
+| 2 · Second / intermediate | [**Nexora**](https://github.com/Gowthamkumar09/Nexora-control-with-ai-bot) | Cloud server for remote laptop control with an AI bot. |
 | 3 · Major / flagship | [**VYNTHERYX**](https://github.com/Gowthamkumar09/VYNTHERYX) | 25-agent autonomous AI software-engineering organisation. Renamed from VYNTRIX on 24 Dec 2026. |
 
 ---
@@ -34,7 +34,7 @@ Built using multiple AI tools — orchestrated, reviewed and shipped by me.
 **25 agents. One autonomous engineering organisation.**
 [Live site](https://vyntheryx.onrender.com) · [Repository](https://github.com/Gowthamkumar09/VYNTHERYX) · [Contributing](https://github.com/Gowthamkumar09/VYNTHERYX/blob/main/CONTRIBUTING.md)
 
-<img src="assets/agents.svg" alt="VYNTHERYX 25 agents" width="100%">
+<img src="assets/agents.svg?v=20261231b" alt="VYNTHERYX 25 agents" width="100%">
 
 All 25 agents run a real-data sweep — no sample defaults, no idle display agents.
 Missions are planned in Mission Control, approved by the operator, bridged to
