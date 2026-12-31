@@ -2,125 +2,92 @@
 
 <img src="assets/hero.svg" alt="Gowtham Kumar — AI Developer" width="100%">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=700&lines=Building+autonomous+multi-agent+systems;25+agents+ship+verified+code+daily;34+repos.+One+living+ecosystem.)](https://github.com/Gowthamkumar09/VYNTHERYX)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=700&lines=Building+autonomous+multi-agent+systems;25+agents.+Verified+work+only.;Honest+systems.+No+fake+green.)](https://github.com/Gowthamkumar09/VYNTHERYX)
 
-<a href="https://github.com/Gowthamkumar09/VYNTHERYX"><img src="assets/btn-ai.svg" width="210"></a>
-<a href="https://github.com/Gowthamkumar09/VYNTHERYX"><img src="assets/btn-agents.svg" width="210"></a>
-<a href="https://github.com/Gowthamkumar09/ApplyPilot"><img src="assets/btn-aiml.svg" width="210"></a>
-
-
-<a href="https://gowthamkumar09.github.io/gowtham-os/"><img src="assets/btn-ecosystem.svg" width="210"></a>
 <a href="https://vyntheryx.onrender.com"><img src="assets/btn-vyntheryx.svg" width="210"></a>
-
+<a href="https://gowthamkumar09.github.io/gowtham-os/"><img src="assets/btn-ecosystem.svg" width="210"></a>
+<a href="https://github.com/Gowthamkumar09/VYNTHERYX"><img src="assets/btn-agents.svg" width="210"></a>
 
 ### I build autonomous AI systems that ship real software — not demos.
 
-**VYNTHERYX**, my flagship, is a 25-agent engineering organisation.
-It discovers real problems, scores them, generates code,
-passes guardrails and tests, and commits verified work
-**every day at 06:00 IST** — publishing each generated app
-as its own public repository. It also improves itself:
-2 of 10 daily slots propose its own new features, an ML
-patch predictor learns from every attempt, and a second
-AI model judges each patch before tests decide.
+**B.Tech CSE (AI & ML), 2024–2028** · Building in public · Open to AIML opportunities and collaboration
 
-**Focus** · Multi-agent orchestration · LLM tooling · Autonomous factories
-**Principle** · Honest systems — guardrails, evals, no fake green
+**Focus** · Multi-agent orchestration · LLM tooling · Autonomous software engineering
+**Principle** · Honest systems — guardrails, evidence, no fake green
 
 Built using multiple AI tools — orchestrated, reviewed and shipped by me.
 
 ---
 
-## 02 — The Living Ecosystem
+## 01 — The Journey
 
-<a href="https://gowthamkumar09.github.io/gowtham-os/">
-  <img src="assets/ecosystem.svg" alt="Gowtham Github Portfolio — The Living Ecosystem" width="100%">
-</a>
-
-<sub>Click to enter · 34 repos (18 active + 16 archived) · Recruiter mode · Touch VYNTHERYX, its 25 agents orbit it</sub>
-
----
-
-## 03 — Shipped Products & Labs
-
-<a href="https://github.com/Gowthamkumar09/VYNTHERYX">
-  <img src="assets/projects.svg" alt="Shipped products" width="100%">
-</a>
-
-[![CampusMuleGuard](https://img.shields.io/badge/CAMPUSMULEGUARD-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/CampusMuleGuard)
-[![Nexora](https://img.shields.io/badge/NEXORA-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/Nexora-control-with-ai-bot)
-[![RepoForge](https://img.shields.io/badge/REPOFORGE-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/repoforge)
-[![ApplyPilot](https://img.shields.io/badge/APPLYPILOT-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/ApplyPilot)
-[![Gowtham Github Portfolio](https://img.shields.io/badge/GOWTHAM_GITHUB_PORTFOLIO-ffffff?style=for-the-badge)](https://github.com/Gowthamkumar09/gowtham-os)
-[![Opportunity Lab](https://img.shields.io/badge/OPPORTUNITY_LAB-000000?style=for-the-badge)](https://github.com/Gowthamkumar09/opportunity-lab)
+| Order | Project | What it is |
+|---|---|---|
+| 1 · First / minor | [**laptop-control-and-tracking-system**](https://github.com/Gowthamkumar09/laptop-control-and-tracking-system) | Smartphone-based remote laptop control, monitoring and tracking in Python. Where it started. |
+| 2 | [**Nexora**](https://github.com/Gowthamkumar09/Nexora-control-with-ai-bot) | Cloud server for remote laptop control with an AI bot. |
+| 3 · Major / flagship | [**VYNTHERYX**](https://github.com/Gowthamkumar09/VYNTHERYX) | 25-agent autonomous AI software-engineering organisation. Renamed from VYNTRIX on 24 Dec 2026. |
 
 ---
+
+## 02 — VYNTHERYX, the Flagship
+
+**25 agents. One autonomous engineering organisation.**
+[Live site](https://vyntheryx.onrender.com) · [Repository](https://github.com/Gowthamkumar09/VYNTHERYX) · [Contributing](https://github.com/Gowthamkumar09/VYNTHERYX/blob/main/CONTRIBUTING.md)
 
 <img src="assets/agents.svg" alt="VYNTHERYX 25 agents" width="100%">
 
-<sub>Guardrails · Per-agent evals · Secret redaction · Loud failure instead of fake green</sub>
+All 25 agents run a real-data sweep — no sample defaults, no idle display agents.
+Missions are planned in Mission Control, approved by the operator, bridged to
+GitHub issues so they survive host restarts, and executed by the daily engine
+with missions first. Issue Scout surfaces other people's open GitHub issues on
+the dashboard; solver proposals stay approval-gated — nothing auto-comments,
+forks or opens PRs in anyone's name.
+
+**Fake-done is mechanically blocked.** An issue closes only with a real diff,
+passing tests, passing typecheck, a hashed build artifact, a GitHub-verified
+commit — and, for website work, verified human screenshot approval. Agent
+debate and judge scores are advisory only; they cannot override missing
+evidence. This gate exists because the bot once fake-closed its own redesign —
+the guardrails, the provenance ledger and the honest limits are all in the repo.
+
+**Measured, not claimed:** a seeded-fault benchmark (**408/408** cases) runs
+in CI across all 25 agents, sweep history tracks regressions, and the public
+site is read-only for visitors — every control stays behind the operator token.
+First external PR (#12, manifest validation by @ashishdhillon) merged 26 Dec 2026.
+Good first issue open: [#41](https://github.com/Gowthamkumar09/VYNTHERYX/issues/41).
+
+<sub>Honest limits: ML patch predictor is collecting data (76/200 attempts, not trained yet) · sandbox is process isolation, not a container · free-tier hosting can sleep, so the engine also runs on GitHub Actions</sub>
 
 ---
 
-## VYNTHERYX in Depth
+## 03 — More Shipped Work
 
-**25 agents. One autonomous engineering organisation.**
+| Project | What it does |
+|---|---|
+| [**CampusMuleGuard**](https://github.com/Gowthamkumar09/CampusMuleGuard) | Money-mule account detector for students — risk scoring, no auto-block, human decides. Synthetic data, rule-based. |
+| [**Gowtham Github Portfolio**](https://gowthamkumar09.github.io/gowtham-os/) | Interactive portfolio — the living ecosystem view of my projects. |
+| [**Agent Tournament**](https://github.com/Gowthamkumar09/vyntheryx-agent-tournament) | The 25 VYNTHERYX agents in a town simulation — equal rules, no advantages, automatic decisions only. |
+| [**ApplyPilot**](https://github.com/Gowthamkumar09/ApplyPilot) | AI-powered resume analysis and job-application assistant. |
+| [**Opportunity Lab**](https://github.com/Gowthamkumar09/opportunity-lab) | Evidence-driven startup-idea validation for student founders. |
 
-Discovery from global feeds → opportunity scoring → agent orchestration →
-guardrails + tests → verified commits to main → daily report.
-Each generated application is published as its own public repository.
-
-**Self-improving (2026-12-26):** 2 of 10 daily slots are reserved for
-VYNTHERYX proposing its own features through a quality gate. Every patch
-attempt is logged to train an ML patch predictor (gradient boosting +
-logistic ensemble with hashed text embeddings — collecting data now,
-trains at 200+ real attempts, not trained yet). Muse Glimmer 1.5 30B
-judges each patch as a second opinion; guardrails + tests still decide.
-Free-first multi-provider fallback (Groq → Gemini → OpenRouter free → …)
-with circuit-breaker skips for no-credit providers, repair retries that
-feed real test failures back to the model, and a 12-minute daily budget
-cap with progress logs.
-
-**Daily flow:** issues queue security-first (2 of 10 slots self-improve)
-→ codebase memory recalls similar failures → a core agent advises →
-smart router picks the model → guardrails + security scanner + Glimmer
-judge + agent debate/voting (security veto) → auto tests + full suite
-(**159/159 API + 26 agent suites**) → verified commit, or an honest
-deferred note in the daily report. Generated apps earn their own repo
-only through the quality gate; dedupe stops near-duplicates.
-
-**Advanced pack (2026-12-26):** agent debate + voting · codebase
-memory/RAG · self-healing CI · auto test generation · security scanner ·
-PR reviewer (drafts only, never posts alone) · Mission Control
-(goal → plan → tasks) · multi-repo health manager · smart provider
-router · release-manager drafts. Public site is read-only for visitors;
-every control stays behind my operator token. First external PR
-(#12, manifest validation by @ashishdhillon) merged 2026-12-26.
-**Next-level pack (2026-12-26, 19 advanced features total):** multi-round
-agent debate (voters see prior dissent, security veto holds) · sandbox
-execution (allowlisted commands, secrets stripped) · visual QA (mobile/
-tablet/desktop checks) · dependency upgrade bot (one at a time, rollback
-contract) · issue auto-triage (drafts only) · observability dashboard
-(traces, quota, agent success) · fine-tune pipeline (dataset export,
-not trained yet) · MCP plugin system (scoped permissions) · demo/social
-generator (drafts, approval-gated, never posts alone).
-Honest limits: ML predictor + fine-tune not trained until 200+ attempts,
-sandbox is process isolation (not a container), embeddings hashed
-offline — details in the VYNTHERYX README.
-
-Built using multiple AI tools, with per-agent evals, shared-memory dedupe,
-secret redaction and loud failure instead of fake green.
+<sub>51 public repositories as of 31 Dec 2026 — including generated apps that passed VYNTHERYX's quality gate, and archived earlier versions kept for honest history.</sub>
 
 ---
 
-## 04 — Contributions
+## 04 — Open-Source Contributions
+
+Quality over count — no duplicate or spam PRs, merged work matters.
+
+- Reviewed and suggested an extra test case on [mealie PR #9443](https://github.com/mealie-recipes/mealie/pull/9443), merged 29 Dec 2026.
+- Reported a dead tutorial link in [build-your-own-x #2159](https://github.com/codecrafters-io/build-your-own-x/issues/2159); fixed upstream and closed 29 Dec 2026.
+- Ongoing quality-contributions push across AI and developer-tooling repositories.
 
 <!-- CONTRIBUTIONS:START -->
 <div align="center">
 
-<img src="assets/contributions.svg" width="100%" alt="729 contributions in the last year">
+<img src="assets/contributions.svg" width="100%" alt="Contribution graph">
 
-<sub>729 contributions in the last year · auto-updated 30 Dec 2026, 01:37 PM IST</sub>
+<sub>Contribution graph snapshot · auto-updated 30 Dec 2026</sub>
 
 </div>
 <!-- CONTRIBUTIONS:END -->
@@ -152,33 +119,10 @@ secret redaction and loud failure instead of fake green.
 <!-- LIVE-AI:START -->
 <div align="center">
 
-<img src="assets/live-ai.svg" alt="Live AI profile" width="900"/>
-
 [![Talk to VYNTHERYX](https://img.shields.io/badge/%E2%97%8F_TALK_TO_MY_AI-000000?style=for-the-badge)](https://vyntheryx.onrender.com)
 [![Portfolio](https://img.shields.io/badge/GOWTHAM_GITHUB_PORTFOLIO-ffffff?style=for-the-badge&logoColor=black)](https://gowthamkumar09.github.io/gowtham-os/)
 
-<sub>Auto-updated daily by GitHub Actions · latest VYNTHERYX commit <code>52b14bd</code> · 30 Dec 2026, 01:37 PM IST</sub>
+<sub>Profile refreshed 31 Dec 2026 · live cards auto-update daily by GitHub Actions</sub>
 
 </div>
 <!-- LIVE-AI:END -->
-
-
----
-
-<div align="center">
-
-## 06 — AI Contributors & Credits
-
-**Built using multiple AI tools — orchestrated, reviewed and shipped by Gowtham Kumar.**
-
-| AI tool | Role |
-|---|---|
-| **Muse** (Meta AI agent) | Code reviews, fixes, security hardening and profile/portfolio work — commits via the Muse GitHub App |
-| **Antigravity** | Initial build environment for VYNTHERYX and early project scaffolding |
-| **ChatGPT** | Ideation, explanations and drafting support |
-
-<sub>Honest credit, no fake accounts: Antigravity and ChatGPT do not have GitHub accounts here, so they cannot appear in GitHub's Contributors sidebar — that sidebar only lists accounts that authored commits. Muse's work lands through the GitHub App. Direction, decisions, review and ownership are Gowtham's.</sub>
-
-</div>
-
-<!-- Co-authored with Muse and ChatGPT -->
